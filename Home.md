@@ -2,20 +2,24 @@ Gerando Modulos com L5 Modular
 
 `php artisan make:module name [--no-migration] [--no-translation]`
 
-app/<br>
-    └── Modules/<br>
-        └── FooBar/<br>
-            ├── Controllers/<br>
-            │   └── FooBarController.php<br>
-            ├── Models/<br>
-            │   └── FooBar.php<br>
-            ├── Views/<br>
-            │   └── index.blade.php<br>
-            ├── Translations/<br>
-            │   └── en/<br>
-            │       └── example.php<br>
-            ├── routes<br>
-            │   ├── api.php<br>
-            │   └── web.php<br>
-            └── helper.php<br>
+```
+laravel-project/
+    app/
+    └── Modules/
+        └── FooBar/
+            ├── Controllers/
+            │   └── FooBarController.php
+            ├── Models/
+            │   └── FooBar.php
+            ├── Views/
+            │   └── index.blade.php
+            ├── Translations/
+            │   └── en/
+            │       └── example.php
+            ├── routes
+            │   ├── api.php
+            │   └── web.php
+            └── helper.php
+                
+```
 
